@@ -36,3 +36,9 @@ PRODUCT_PACKAGES += \
     libsynaFpSensorTestNwd \
     libexynoscamera \
     libexynoscamera3
+PRODUCT_COPY_FILES += vendor/samsung/a6lte/proprietary/vendor/lib/libbauthserver.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbauthserver.so
+PRODUCT_COPY_FILES += vendor/samsung/a6lte/proprietary/vendor/lib/libbauthtzcommon.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbauthtzcommon.so
+PRODUCT_COPY_FILES += vendor/samsung/a6lte/proprietary/vendor/lib/libegis_fp_normal_sensor_test.so:$(TARGET_COPY_OUT_VENDOR)/lib/libegis_fp_normal_sensor_test.so
+PRODUCT_COPY_FILES += vendor/samsung/a6lte/proprietary/vendor/lib/libsynaFpSensorTestNwd.so:$(TARGET_COPY_OUT_VENDOR)/lib/libsynaFpSensorTestNwd.so
+PRODUCT_COPY_FILES += vendor/samsung/a6lte/proprietary/vendor/lib/libgf_in_system_lib.so:$(TARGET_COPY_OUT_VENDOR)/lib/libgf_in_system_lib.so
+PRODUCT_COPY_FILES += vendor/samsung/a6lte/proprietary/vendor/lib/libqfp_sensortest.so:$(TARGET_COPY_OUT_VENDOR)/lib/libqfp_sensortest.so
